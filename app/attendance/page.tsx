@@ -11,6 +11,8 @@ const quickLinks = [
 
 const venueContent = {
   title: "Venue",
+  address:
+    "Sofitel Harbin hotel, No. 68 Ganshui Road, Xiangfang District, Harbin, Heilongjiang, 150090, China",
   description: `Harbin is a unique city in northeastern China, known for its extremely cold winters and rich cultural blend of Chinese and Russian influences. Often called the "Ice City," Harbin becomes a winter wonderland every year, attracting visitors from around the world.
 
 One of the most famous events in Harbin is the Harbin International Ice and Snow Festival. During this festival, massive ice sculptures and snow buildings are created, some as large as real buildings. At night, these sculptures are illuminated with colorful lights, creating a magical atmosphere.
@@ -77,9 +79,33 @@ export default function AttendancePage() {
 
       <section className="bg-surface-container-low py-24">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
-          <h2 className="font-headline text-4xl font-bold mb-12 text-on-background">
+          <h2 className="font-headline text-4xl font-bold mb-8 text-on-background">
             {venueContent.title}
           </h2>
+          <div
+            role="note"
+            aria-label="Venue address"
+            className="group relative mb-12 overflow-hidden rounded-3xl border bg-surface-container-low p-8 shadow-[0_18px_40px_-28px_rgba(40,52,57,0.35)] border-primary/25 ring-1 ring-primary/15"
+          >
+            <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-primary/35 to-transparent" />
+            <div className="absolute right-0 top-0 h-24 w-24 rounded-full bg-primary/8 blur-2xl opacity-70" />
+            <div className="relative z-10">
+              <div className="flex items-center gap-3 mb-4">
+                <span
+                  aria-hidden="true"
+                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary text-sm font-bold"
+                >
+                  i
+                </span>
+                <h3 className="font-headline font-bold text-xl text-on-surface">
+                  Venue Address
+                </h3>
+              </div>
+              <p className="text-on-surface-variant body-md leading-relaxed">
+                {venueContent.address}
+              </p>
+            </div>
+          </div>
 
           <div className="prose prose-invert max-w-none mb-12">
             <div className="space-y-4">
