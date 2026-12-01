@@ -243,7 +243,7 @@ export default function AttendancePage() {
                         key={day.date + itemIndex}
                         className="border-t border-outline-variant/30 transition-colors odd:bg-surface-container-lowest even:bg-surface-container-low hover:bg-surface-container"
                       >
-                        <td className="px-6 py-4 align-top font-label text-sm font-semibold tabular-nums text-primary whitespace-nowrap">
+                        <td className="px-6 py-4 align-baseline font-label text-sm font-semibold tabular-nums text-primary whitespace-nowrap">
                           {item.time || (
                             <span
                               aria-label="Time to be announced"
@@ -253,7 +253,7 @@ export default function AttendancePage() {
                             </span>
                           )}
                         </td>
-                        <td className="px-6 py-4 text-on-surface leading-relaxed">
+                        <td className="px-6 py-4 align-baseline text-on-surface leading-relaxed">
                           {item.task}
                         </td>
                       </tr>
