@@ -38,6 +38,44 @@ Harbin's history has been shaped by its location near Russia. This influence is 
   ],
 };
 
+const scheduleContent = [
+  {
+    date: "2027-01-08",
+    label: "8 January 2027",
+    weekday: "Friday",
+    items: [{ time: "10:00 - 17:00", task: "Registration" }],
+  },
+  {
+    date: "2027-01-09",
+    label: "9 January 2027",
+    weekday: "Saturday",
+    items: [
+      { time: "", task: "Opening ceremony" },
+      { time: "", task: "Keynote: Prof. Dr. Dong Qiao" },
+      { time: "", task: "Keynote: Prof. Dr. Yang Gao" },
+      { time: "", task: "Group photo" },
+      { time: "", task: "Lunch" },
+      {
+        time: "",
+        task: "Parallel sessions #1, #2, #3, #4, #5 (20 min presentation and Q&A) #1",
+      },
+      { time: "", task: "Banquet" },
+    ],
+  },
+  {
+    date: "2027-01-10",
+    label: "10 January 2027",
+    weekday: "Sunday",
+    items: [
+      {
+        time: "",
+        task: "The Space Environment Simulation Research Infrastructure (SESRI), Harbin Institute of Technology (HIT)",
+      },
+      { time: "", task: "Lunch" },
+    ],
+  },
+];
+
 export default function AttendancePage() {
   return (
     <main className="pt-24">
@@ -144,21 +182,91 @@ export default function AttendancePage() {
         <div className="grid grid-cols-1 gap-8">
           <div
             id="schedule"
-            className="bg-surface-container-lowest p-12 rounded-2xl flex flex-col justify-between min-h-[400px]"
+            className="bg-surface-container-lowest p-6 sm:p-12 rounded-2xl"
           >
-            <div>
+            <div className="mb-10">
               <h2 className="font-headline text-3xl font-bold mb-4">
                 Conference Schedule
               </h2>
-              <p className="text-on-surface-variant max-w-md">Coming Soon</p>
+              <p className="text-on-surface-variant max-w-2xl">
+                8 – 10 January 2027 · Harbin, China
+              </p>
             </div>
-            <div className="mt-12 p-8 border-2 border-dashed border-outline-variant rounded-xl flex items-center justify-center bg-background/50">
-              <div className="text-center">
-                <p className="font-headline font-bold text-primary tracking-tight">
-                  Full schedule coming soon
-                </p>
-              </div>
+
+            <div className="overflow-x-auto rounded-2xl border border-outline-variant/40 shadow-[0_18px_40px_-28px_rgba(40,52,57,0.35)]">
+              <table className="w-full min-w-[560px] border-collapse text-left">
+                <caption className="sr-only">
+                  Conference schedule, 8 to 10 January 2027
+                </caption>
+                <thead>
+                  <tr className="bg-primary text-on-primary">
+                    <th
+                      scope="col"
+                      className="w-40 px-6 py-4 font-label text-xs font-semibold uppercase tracking-wider"
+                    >
+                      Time
+                    </th>
+                    <th
+                      scope="col"
+                      className="px-6 py-4 font-label text-xs font-semibold uppercase tracking-wider"
+                    >
+                      Programme
+                    </th>
+                  </tr>
+                </thead>
+                {scheduleContent.map((day, dayIndex) => (
+                  <tbody key={day.date}>
+                    <tr className="bg-primary-container">
+                      <th
+                        scope="colgroup"
+                        colSpan={2}
+                        className="px-6 py-3 text-left"
+                      >
+                        <div className="flex items-center gap-3">
+                          <span className="inline-flex items-center rounded-full bg-primary px-3 py-0.5 font-label text-xs font-semibold tracking-wider text-on-primary">
+                            DAY {dayIndex + 1}
+                          </span>
+                          <time
+                            dateTime={day.date}
+                            className="font-headline font-bold text-on-primary-container"
+                          >
+                            {day.label}
+                          </time>
+                          <span className="font-label text-sm text-on-primary-container/70">
+                            {day.weekday}
+                          </span>
+                        </div>
+                      </th>
+                    </tr>
+                    {day.items.map((item, itemIndex) => (
+                      <tr
+                        key={day.date + itemIndex}
+                        className="border-t border-outline-variant/30 transition-colors odd:bg-surface-container-lowest even:bg-surface-container-low hover:bg-surface-container"
+                      >
+                        <td className="px-6 py-4 align-top font-label text-sm font-semibold tabular-nums text-primary whitespace-nowrap">
+                          {item.time || (
+                            <span
+                              aria-label="Time to be announced"
+                              className="text-outline-variant"
+                            >
+                              —
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-6 py-4 text-on-surface leading-relaxed">
+                          {item.task}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                ))}
+              </table>
             </div>
+
+            <p className="mt-4 font-label text-xs text-on-surface-variant">
+              Times are local (China Standard Time, UTC+8). The schedule is
+              subject to change.
+            </p>
           </div>
 
           <div className="bg-surface-container-low rounded-2xl p-12">
