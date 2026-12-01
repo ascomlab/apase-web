@@ -38,6 +38,23 @@ Harbin's history has been shaped by its location near Russia. This influence is 
   ],
 };
 
+const presentationTemplates = [
+  {
+    label: "Download PDF",
+    format: "PDF",
+    size: "336 KB",
+    href: getAssetPath("/templates/APASE2027_Template_2page.pdf"),
+    primary: true,
+  },
+  {
+    label: "Download PPTX",
+    format: "PPTX",
+    size: "185 KB",
+    href: getAssetPath("/templates/APASE2027_Template_2page.pptx"),
+    primary: false,
+  },
+];
+
 const scheduleContent = [
   {
     date: "2027-01-08",
@@ -278,6 +295,60 @@ export default function AttendancePage() {
                 Guidelines for presenters to ensure smooth and engaging oral
                 presentations at the conference.
               </p>
+            </div>
+
+            <div className="relative mb-12 overflow-hidden rounded-3xl border bg-surface-container-low p-8 shadow-[0_18px_40px_-28px_rgba(40,52,57,0.35)] border-primary/25 ring-1 ring-primary/15">
+              <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-primary/35 to-transparent" />
+              <div className="absolute right-0 top-0 h-24 w-24 rounded-full bg-primary/8 blur-2xl opacity-70" />
+              <div className="relative z-10">
+                <h3 className="font-headline font-bold text-xl text-on-surface mb-2">
+                  Presentation Template
+                </h3>
+                <p className="text-on-surface-variant leading-relaxed mb-6">
+                  The presenter can download the presentation template from
+                  this link.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  {presentationTemplates.map((file) => (
+                    <a
+                      key={file.format}
+                      href={file.href}
+                      download
+                      aria-label={`${file.label} presentation template (${file.size})`}
+                      className={`inline-flex items-center justify-center gap-3 rounded-full px-6 py-3 font-label text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
+                        file.primary
+                          ? "bg-primary text-on-primary shadow-sm hover:bg-primary-dim hover:shadow-md"
+                          : "border border-primary/40 bg-surface-container-lowest text-primary hover:border-primary hover:bg-primary-container"
+                      }`}
+                    >
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="h-4 w-4"
+                      >
+                        <path d="M12 4v12" />
+                        <path d="m6 10 6 6 6-6" />
+                        <path d="M4 20h16" />
+                      </svg>
+                      <span>{file.label}</span>
+                      <span
+                        className={
+                          file.primary
+                            ? "text-on-primary/70 font-normal"
+                            : "text-on-surface-variant font-normal"
+                        }
+                      >
+                        {file.size}
+                      </span>
+                    </a>
+                  ))}
+                </div>
+              </div>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
