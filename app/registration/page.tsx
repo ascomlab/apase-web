@@ -7,7 +7,6 @@ const registrationFeeSections = [
         category: "Presentation Only",
         rate: "US $450 / CNY3200",
       },
-      { category: "Listeners", rate: "US $280 / CNY1900" },
       {
         category: "Listeners (Onsite Registration)",
         rate: "US $300 / CNY2100",
@@ -22,7 +21,6 @@ const registrationFeeSections = [
         category: "Presentation Only",
         rate: "US $400 / CNY2800",
       },
-      { category: "Listeners", rate: "US $240 / CNY1600" },
       {
         category: "Listeners (Onsite Registration)",
         rate: "US $260 / CNY1800",
