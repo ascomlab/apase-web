@@ -60,7 +60,7 @@ const scheduleContent = [
     date: "2027-01-08",
     label: "8 January 2027",
     weekday: "Friday",
-    items: [{ time: "10:00 - 17:00", task: "Registration" }],
+    items: [{ time: "14:00 - 18:00", task: "Registration" }],
   },
   {
     date: "2027-01-09",
@@ -74,7 +74,7 @@ const scheduleContent = [
       { time: "", task: "Lunch" },
       {
         time: "",
-        task: "Parallel sessions #1, #2, #3, #4, #5 (20 min presentation and Q&A) #1",
+        task: "Parallel sessions (10-15 min presentation and Q&A)",
       },
       { time: "", task: "Banquet" },
     ],
