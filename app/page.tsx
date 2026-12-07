@@ -42,14 +42,14 @@ const importantDates = [
     year: "2026",
     title: "Paper Submission Deadline",
     description: "Deadline for full paper submission",
-    active: todayKey >= getMilestoneKey("NOV 30", "2026")!,
+    active: todayKey >= getMilestoneKey("DEC 27", "2026")!,
   },
   {
     date: "DEC 6",
     year: "2026",
     title: "Notification of Acceptance",
     description: "Deadline to notify authors of acceptance results",
-    active: todayKey >= getMilestoneKey("DEC 6", "2026")!,
+    active: todayKey >= getMilestoneKey("Jan 3", "2027")!,
   },
   {
     date: "JAN 8",

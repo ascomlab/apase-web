@@ -1,12 +1,12 @@
 export const importantDate = [
  
   {
-    date: "Nov 30 2026",
+    date: "Dec 27 2026",
     title: "Paper Submission Deadline",
     description: "Deadline for full paper submission",
   },
   {
-    date: "Dec 6 2026",
+    date: "Jan 3 2027",
     title: "Notification of Acceptance",
     description: "Deadline to notify authors of acceptance results",
   },
