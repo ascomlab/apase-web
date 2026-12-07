@@ -362,7 +362,7 @@ export default function AttendancePage() {
                       •
                     </span>
                     <span className="text-on-surface-variant text-sm">
-                      Duration: 15-20 minutes including Q&A
+                      Duration: 10-15 minutes including Q&A
                     </span>
                   </li>
                   <li className="flex gap-3">
