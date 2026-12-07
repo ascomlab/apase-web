@@ -38,15 +38,15 @@ const todayKey = getTodayKey("Asia/Shanghai");
 
 const importantDates = [
   {
-    date: "NOV 30",
+    date: "DEC 27",
     year: "2026",
     title: "Paper Submission Deadline",
     description: "Deadline for full paper submission",
     active: todayKey >= getMilestoneKey("DEC 27", "2026")!,
   },
   {
-    date: "DEC 6",
-    year: "2026",
+    date: "JAN 3",
+    year: "2027",
     title: "Notification of Acceptance",
     description: "Deadline to notify authors of acceptance results",
     active: todayKey >= getMilestoneKey("Jan 3", "2027")!,
