@@ -68,6 +68,7 @@ const scheduleContent = [
     weekday: "Saturday",
     items: [
       { time: "", task: "Opening ceremony" },
+      { time: "", task: "Opening ceremony" },
       { time: "", task: "Keynote: Prof. Dr. Dong Qiao" },
       { time: "", task: "Keynote: Prof. Dr. Yang Gao" },
       { time: "", task: "Group photo" },
