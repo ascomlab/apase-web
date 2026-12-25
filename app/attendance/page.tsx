@@ -76,7 +76,7 @@ const scheduleContent = [
       { time: "11:00-11:30", task: "Keynote 3: Prof.Xue Wan, Technology and Engineering Center for Space Utilization, Chinese Academy of Sciences" },
       { time: "11:30-12:00", task: "Keynote 4: "  },
       { time: "12:00-14:00", task: "Lunch" },
-      {time: "14:00-17:20", task: "Parallel sessions (10-15 min presentation and Q&A)",},
+      {time: "14:00-17:20", task: "Parallel sessions 1,2,3 (10-15 min presentation and Q&A)",},
       { time: "17:30-19:30", task: "Banquet" },
     ],
   },
