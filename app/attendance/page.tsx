@@ -67,10 +67,12 @@ const scheduleContent = [
     label: "9 January 2027",
     weekday: "Saturday",
     items: [
-      { time: "", task: "Opening ceremony" },
-      { time: "", task: "Opening ceremony" },
-      { time: "", task: "Keynote: Prof. Dr. Dong Qiao" },
-      { time: "", task: "Keynote: Prof. Dr. Yang Gao" },
+      { time: "08:00-09:00", task: "Registration" },
+      { time: "09:00-09:20", task: "Opening ceremony" },
+      { time: "09:20-9:30", task: "Group photo" },
+      { time: "09:30-10:00", task: "Keynote 1: Prof. Dr. Dong Qiao" },
+      { time: "10:00-10:30", task: "Break" },
+      { time: "10:30-11:00", task: "Keynote 2: Prof. Dr. Yang Gao" },
       { time: "", task: "Group photo" },
       { time: "", task: "Lunch" },
       {
