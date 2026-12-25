@@ -48,7 +48,7 @@ export const speakers: Speaker[] = [
 
   {
     id: "speaker-3",
-    name: "Prof. Xue Wan",
+    name: "Prof.Dr.Xue Wan",
     title: " ",
     subtitle: " ",
     image: "/images/keynote-speakers/profile-placeholder.jpg",
