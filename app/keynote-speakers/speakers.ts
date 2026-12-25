@@ -51,7 +51,7 @@ export const speakers: Speaker[] = [
     name: "Prof. Xue Wan",
     title: " ",
     subtitle: " ",
-    image: "/images/keynote-speakers/profGao.jpg",
+    image: "/images/keynote-speakers/profile-placeholder.jpg",
     imageAlt: "Professional portrait of a speaker",
     quote:
       "xLorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
