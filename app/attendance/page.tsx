@@ -75,7 +75,7 @@ const scheduleContent = [
       { time: "10:30-11:00", task: "Keynote 2: Prof.Yang GAO, Professor, the Department of Mechanical and Aerospace Engineering at the Hong Kong University of Science and Technology" },
       { time: "11:00-11:30", task: "Keynote 3: Prof.Xue Wan, Technology and Engineering Center for Space Utilization, Chinese Academy of Sciences" },
       { time: "11:30-12:00", task: "Keynote 4: "  },
-      { time: "", task: "Lunch" },
+      { time: "12:00-14:00", task: "Lunch" },
       {time: "14:00-17:20", task: "Parallel sessions (10-15 min presentation and Q&A)",},
       { time: "17:30-19:30", task: "Banquet" },
     ],
@@ -86,10 +86,10 @@ const scheduleContent = [
     weekday: "Sunday",
     items: [
       {
-        time: "",
+        time: "09:00-12:00 ",
         task: "The Space Environment Simulation Research Infrastructure (SESRI), Harbin Institute of Technology (HIT)",
       },
-      { time: "", task: "Lunch" },
+      { time: "12:00-14:00", task: "Lunch" },
     ],
   },
 ];
